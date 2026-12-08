@@ -22,7 +22,7 @@ flowchart LR
 
 ## Simulink model
 
-![Simulink Model](./docs/images/simulink-model.png)
+![Simulink Model](.images/Simulink Model.png)
 
 The model consists of:
 
