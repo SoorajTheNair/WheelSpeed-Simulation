@@ -1,7 +1,9 @@
 # Wheel Speed Measurement and Simulation using MATLAB Simulink
 Team members:
 -Sooraj Nair
+
 -Arya Kubde
+
 -Atharva Pardeshi
 
 A hardware-based wheel speed simulation and measurement system using an Arduino Uno, Raspberry Pi Pico and MATLAB Simulink. The project emulates the digital pulse output of an automotive Hall-effect wheel speed sensor and calculates wheel rotational speed (RPM) and linear speed (km/h) from the measured pulse frequency.
