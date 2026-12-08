@@ -1,5 +1,5 @@
 # Wheel Speed Measurement and Simulation using MATLAB Simulink
-Team members:
+Team Members:
 
 -Sooraj Nair
 
