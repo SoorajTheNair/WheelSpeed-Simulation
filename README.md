@@ -22,7 +22,7 @@ flowchart LR
 
 ## Simulink model
 
-![Simulink wheel speed measurement model](docs/images/simulink-model.png)
+![Simulink Model](./docs/images/simulink-model.png)
 
 The model consists of:
 
